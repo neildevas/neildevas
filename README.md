@@ -12,6 +12,8 @@
 
 I enjoy turning ideas into useful things, from first sketch to working product. I’m always learning, experimenting, and getting better at both the code and the design.
 
+Check out my projects: [Archive of a Drawer](https://archive-of-a-drawer.onrender.com), [Sketches as Postcards](https://sketches-as-postcards.onrender.com), and [India New York 35mm](https://india-new-york-35mm.onrender.com).
+
 <p align="center">
   <a href="https://github.com/neildevas">GitHub</a>
 </p>
